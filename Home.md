@@ -20,6 +20,8 @@ Our project is structured as follows:
 - React Native using Expo: `/apps/expo`
 - Nextjs: `/apps/nextjs`
 
+For more information on the directory structure and a short explanation on each file check [this page](https://github.com/abasnfarah/Tennis-Self-Serve/wiki/Repo-Overview) out.
+
 ---
 
 ## React Native using Expo
