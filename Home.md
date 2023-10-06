@@ -10,6 +10,7 @@ Welcome to the project's GitHub Wiki! Here you'll find insights into our project
 - [React Native using Expo](#react-native-using-expo)
 - [Nextjs](#nextjs)
 - [Clerk Authentication](#clerk-authentication)
+- [Tailwind CSS for Styling](#tailwind-css-for-styling)
 
 ---
 
