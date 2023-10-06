@@ -70,5 +70,13 @@ For more insights into our Clerk implementation and setup, refer to our dedicate
 
 ---
 
+## Tailwind CSS for Styling
+
+Tailwind CSS is a utility-first CSS framework packed with classes that help us design robust and responsive interfaces without writing custom styles. It enables rapid UI development and ensures consistency across our application.
+
+[Read more about Tailwind CSS](https://tailwindcss.com/docs)
+
+---
+
 Thank you for navigating our wiki! Feel free to explore other sections for more in-depth information.
 
