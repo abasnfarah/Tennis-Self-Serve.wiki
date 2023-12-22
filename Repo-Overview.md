@@ -8,6 +8,8 @@ This document explains the file structure of the repository, detailing the purpo
 2. [VSCode Configuration](#vscode-configuration)
 3. [Expo (React Native)](#expo-react-native)
 4. [NextJS](#nextjs)
+5. [OpenCV](#openCV)
+6. [Sensor](#sensor)
 5. [Common Packages](#common-packages)
 6. [Patches](#patches)
 
@@ -45,6 +47,19 @@ This document explains the file structure of the repository, detailing the purpo
 - `next.config.mjs`, `tsconfig.json`, and `.eslintrc.cjs`: Configuration files for Next.js, TypeScript, and ESLint respectively.
 - `package.json`: Lists dependencies for the Next.js app.
 - `src`: Contains the source code for the app, including pages, middleware, styles, and utilities.
+
+### OpenCV
+
+- located in the `apps/flask/pose_estimation` directory.
+- Uses OpenCV to do pose estimation on video input
+- Integrated with Flask API
+
+### Sensor
+
+- Located in the `apps/devices` directory.
+- Fetches data from onboard IMU to track speed and swing velocity and postion.
+- Using the Arduino Nano.
+- Graphs swing in 3D with position, velocity and acceleration.
 
 ### Common Packages
 
